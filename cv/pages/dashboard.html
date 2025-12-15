@@ -3,14 +3,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aplicación CV</title>
-    <link rel="stylesheet" href="/assets/css/dashboard.css">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
 </head>
 <body>
     <div class="container">
-        <div data-include="/components/sidebar.html"></div>
+        <div data-include="/assets/components/sidebar.html"></div>
     </div>
     <main class="main">
-        <div data-include="/components/header.html"></div>
+        <div data-include="/assets/components/header.html"></div>
         <section class="cards">
             <div class="card">
                 <h3>Proyectos</h3>
@@ -30,12 +30,27 @@
             </div>            
         </section>
         <section class="tabla-section">
-            
             <div class="row" style="display:flex; justify-content:space-between; align-items:center;">
                     <h2>Últimos Proyectos</h2>
-                    <a href="create_project.html" class="btn-nuevo">➕ Crear Proyecto</a>
+                    <a href="../assets/components/create_project.html" class="btn-nuevo">➕ Crear Proyecto</a>
                 </div>
+
+            <table class="tabla-proyectos" id="tabalaProyectos">
+                <thead>
+                    <tr>
+                        <th>Título</th>
+                        <th>Descripción</th>
+                        <th>Imagen</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="proyectosTableBody">
+                    <!-- Filas de proyectos se insertarán aquí dinámicamente -->
+                </tbody>
         </section>
     </main>
+    <script src="/assets/js/include.js"></script>
+    <script src="/assets/js/load.js"></script>
+    <script src="/assets/js/dashboard.js"></script>
 </body>
 </html>

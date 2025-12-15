@@ -3,16 +3,16 @@
  formRegistro.addEventListener('submit', function(event) {
     event.preventDefault();
 
-    const user =[
-        nombres = document.getElementById('nombres').value,
-        apellidos = document.getElementById('apellidos').value,
-        cedula = document.getElementById('cedula').value,
-        fecha= document.getElementById('fecha').value,
-        email = document.getElementById('email').value,
-        direccion = document.getElementById('direccion').value,
-        username = document.getElementById('username').value,
-        password = document.getElementById('password').value
-    ];
+    const user ={
+        nombres: document.getElementById('nombres').value,
+        apellidos: document.getElementById('apellidos').value,
+        cedula: document.getElementById('cedula').value,
+        fecha: document.getElementById('fecha').value,
+        email : document.getElementById('email').value,
+        direccion: document.getElementById('direccion').value,
+        username: document.getElementById('username').value,
+        password : document.getElementById('password').value
+    };
 
     console.log(user);
 
